@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Confession</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #fff0f5;
+            padding: 50px;
+        }
+        h1 {
+            color: #ff1493;
+        }
+        button {
+            background-color: #ff69b4;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 10px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #ff85c1;
+        }
+        #response {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Do you love me? 💖</h1>
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+
+    <div id="response"></div>
+
+    <script>
+        document.getElementById('yesBtn').addEventListener('click', function() {
+            document.getElementById('response').innerHTML = '<p>Yay! I love you! Let\'s plan our future together. 💕</p>';
+            // Optional redirect if you create another page:
+            // window.location.href = 'celebration.html';
+        });
+
+        document.getElementById('noBtn').addEventListener('click', function() {
+            document.getElementById('response').innerHTML = '<p>That\'s okay, I\'ll always cherish our time. 😊</p>';
+        });
+    </script>
+</body>
+</html>
